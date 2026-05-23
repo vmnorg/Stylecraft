@@ -151,7 +151,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col-reverse gap-6 sm:flex-row sm:items-center sm:justify-between border-t border-cream/10 pt-8">
           <p className="text-xs text-cream/50">
-            © {new Date().getFullYear()} StyleCraft. Tous droits réservés. Fait main à Paris.
+            © {new Date().getFullYear()} StyleCraft. Tous droits réservés. Fait main à Agadir.
           </p>
           <div className="flex items-center gap-3">
             <a

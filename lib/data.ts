@@ -261,7 +261,7 @@ export const testimonials: Testimonial[] = [
     name: "Julien Mercier",
     role: "Avocat",
     quote:
-      "Cinq chemises et deux costumes plus tard, je n'achète plus rien ailleurs. Le rapport qualité-prix est sans comparaison à Paris.",
+      "Cinq chemises et deux costumes plus tard, je n'achète plus rien ailleurs. Le rapport qualité-prix est sans comparaison à Agadir.",
     rating: 5,
     image:
       "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",

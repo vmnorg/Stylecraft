@@ -1,8 +1,8 @@
 # StyleCraft — Custom Tailoring Website
 
-A premium, production-ready Next.js 14 website for **StyleCraft**, a Parisian
-custom tailoring atelier. Built with App Router, Tailwind CSS, shadcn-style
-components, and Framer Motion.
+A premium, production-ready Next.js 14 website for **StyleCraft**, a custom
+tailoring atelier based in Agadir. Built with App Router, Tailwind CSS,
+shadcn-style components, and Framer Motion.
 
 > *L'élégance d'un vêtement pensé pour vous.*
 
@@ -150,4 +150,4 @@ Add the `NEXT_PUBLIC_*` variables in your provider's dashboard before deploying.
 
 ---
 
-Made in Paris. © StyleCraft.
+Made in Agadir. © StyleCraft.

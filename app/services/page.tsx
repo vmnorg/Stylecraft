@@ -18,7 +18,7 @@ import { formatPrice } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Services sur-mesure",
   description:
-    "Costumes de mariage, tenues d'événement, cérémonies traditionnelles et vestiaire quotidien — découvrez tous nos services de tailleur à Paris.",
+    "Costumes de mariage, tenues d'événement, cérémonies traditionnelles et vestiaire quotidien — découvrez tous nos services de tailleur à Agadir.",
 };
 
 export default function ServicesPage() {

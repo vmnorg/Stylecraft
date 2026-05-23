@@ -31,7 +31,7 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className="eyebrow text-gold-300 mb-6"
           >
-            Atelier de tailleur — Paris depuis 2012
+            Atelier de tailleur — Agadir depuis 2025
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}

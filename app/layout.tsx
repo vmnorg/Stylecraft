@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   keywords: [
     "tailleur sur-mesure",
     "costume mariage",
-    "costume Paris",
+    "costume Agadir",
     "chemise sur-mesure",
     "tailleur français",
     "bespoke tailoring",

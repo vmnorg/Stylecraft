@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Une question, un projet ? Contactez l'atelier StyleCraft à Paris — par téléphone, e-mail, WhatsApp ou directement sur place.",
+    "Une question, un projet ? Contactez l'atelier StyleCraft à Agadir — par téléphone, e-mail, WhatsApp ou directement sur place.",
 };
 
 export default function ContactPage() {

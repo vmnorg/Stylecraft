@@ -23,10 +23,10 @@ export const siteConfig = {
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "212684271657",
   email: process.env.NEXT_PUBLIC_EMAIL ?? "contact@stylecraft.fr",
   address: {
-    street: process.env.NEXT_PUBLIC_ADDRESS_STREET ?? "12 Rue du Faubourg Saint-Honoré",
-    city: process.env.NEXT_PUBLIC_ADDRESS_CITY ?? "Paris",
-    zip: process.env.NEXT_PUBLIC_ADDRESS_ZIP ?? "75008",
-    country: process.env.NEXT_PUBLIC_ADDRESS_COUNTRY ?? "FR",
+    street: process.env.NEXT_PUBLIC_ADDRESS_STREET ?? "45 Boulevard Hassan II",
+    city: process.env.NEXT_PUBLIC_ADDRESS_CITY ?? "Agadir",
+    zip: process.env.NEXT_PUBLIC_ADDRESS_ZIP ?? "80000",
+    country: process.env.NEXT_PUBLIC_ADDRESS_COUNTRY ?? "MA",
   },
   social: {
     instagram: process.env.NEXT_PUBLIC_INSTAGRAM ?? "https://instagram.com/stylecraft",

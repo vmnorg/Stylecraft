@@ -14,16 +14,16 @@ export const metadata: Metadata = {
 
 const team = [
   {
-    name: "Lina Faure",
-    role: "Fondatrice & maître tailleur",
-    image:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80",
-  },
-  {
-    name: "Marc Aubert",
-    role: "Coupeur principal",
+    name: "Ayoub Idihia",
+    role: "Co-fondateur & maître tailleur",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    name: "Rania Idbouzin",
+    role: "Co-fondatrice & directrice de création",
+    image:
+      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80",
   },
   {
     name: "Inès Calvi",
@@ -68,7 +68,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="L'atelier"
         title="Un atelier de quartier, une exigence d'autrefois"
-        description="Depuis 2012, StyleCraft façonne dans son atelier du 8e arrondissement des vêtements pensés pour durer — et pour ressembler à ceux qui les portent."
+        description="Depuis 2025, StyleCraft façonne dans son atelier d'Agadir des vêtements pensés pour durer — et pour ressembler à ceux qui les portent."
         image="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=2000&q=80"
       />
 
@@ -79,7 +79,7 @@ export default function AboutPage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-md">
               <Image
                 src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1200&q=80"
-                alt="Atelier StyleCraft à Paris"
+                alt="Atelier StyleCraft à Agadir"
                 fill
                 sizes="(min-width:1024px) 50vw, 100vw"
                 className="object-cover"
@@ -103,15 +103,16 @@ export default function AboutPage() {
             </h2>
             <div className="mt-7 space-y-5 text-muted-foreground leading-relaxed">
               <p>
-                Tout commence en 2012, dans un petit local du Marais. Lina Faure, formée chez
-                les plus grands tailleurs napolitains, fait un constat : le sur-mesure de qualité
-                est devenu hors de portée. Elle imagine alors un atelier qui réconcilie excellence
+                Tout commence en 2025, dans un atelier d'Agadir. Ayoub Idihia et
+                Rania Idbouzin, formés aux meilleures écoles du tailleur sur-mesure,
+                font un constat : la qualité d'un vêtement pensé pour soi est devenue hors de
+                portée. Ils imaginent alors un atelier qui réconcilie excellence
                 artisanale et tarifs justes.
               </p>
               <p>
-                Douze ans plus tard, StyleCraft a habillé plus de 2 400 client·e·s — mariés du
-                samedi, jeunes diplômés, dirigeants discrets, célébrants traditionnels. Chacun
-                reparti avec une pièce qui lui ressemble, pas une fois.
+                Aujourd'hui, StyleCraft accueille mariés du samedi, jeunes diplômés,
+                dirigeants discrets et célébrants traditionnels — chacun reparti avec une pièce
+                qui lui ressemble, pas une fois.
               </p>
               <p>
                 Notre atelier reste à taille humaine. Vous y rencontrez le ou la maître tailleur

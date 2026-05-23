@@ -269,8 +269,8 @@ export default function BookingForm() {
                   <Label className="mb-3 block">Lieu</Label>
                   <div className="grid sm:grid-cols-2 gap-3">
                     {[
-                      { v: "atelier", t: "En atelier", d: "Paris 8e — 12 Rue du Faubourg Saint-Honoré" },
-                      { v: "domicile", t: "À domicile", d: "Paris & Île-de-France (+ 80 €)" },
+                      { v: "atelier", t: "En atelier", d: "Agadir — 45 Boulevard Hassan II" },
+                      { v: "domicile", t: "À domicile", d: "Agadir & environs (supplément)" },
                     ].map((o) => {
                       const active = values.location === o.v;
                       return (
@@ -367,7 +367,7 @@ export default function BookingForm() {
                     { k: "Service", v: selectedService?.title ?? "—" },
                     { k: "Date", v: selectedDate ? `${selectedDate.weekday} ${selectedDate.day} ${selectedDate.month}` : "—" },
                     { k: "Heure", v: values.time || "—" },
-                    { k: "Lieu", v: values.location === "atelier" ? "En atelier (Paris 8e)" : "À domicile" },
+                    { k: "Lieu", v: values.location === "atelier" ? "En atelier (Agadir)" : "À domicile" },
                     { k: "Nom", v: `${values.firstName} ${values.lastName}`.trim() || "—" },
                     { k: "Contact", v: [values.email, values.phone].filter(Boolean).join(" — ") || "—" },
                   ].map((row) => (
