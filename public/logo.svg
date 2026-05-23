@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" fill="none" role="img" aria-label="StyleCraft">
+  <g transform="translate(6, 12) scale(1.33)" stroke="#c9a961" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="6" cy="6" r="3"/>
+    <path d="M8.12 8.12 12 12"/>
+    <path d="M20 4 8.12 15.88"/>
+    <circle cx="6" cy="18" r="3"/>
+    <path d="M14.8 14.8 20 20"/>
+  </g>
+  <text x="56" y="39" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#1a1a1a">StyleCraft</text>
+</svg>
